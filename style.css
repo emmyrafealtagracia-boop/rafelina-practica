@@ -1,0 +1,30 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #0e0d0d;
+}
+
+
+header {
+  background-color: #c05185;
+  color: rgb(112, 40, 40);
+  text-align: center;
+  padding: 15px;
+}
+
+
+.contenedor {
+  display: flex;                 
+  justify-content: space-around; 
+  align-items: center;           
+  padding: 20px;
+}
+
+
+.caja {
+  background-color: rgb(108, 188, 219);
+  padding: 20px;
+  width: 120px;
+  text-align: center;
+  border-radius: 8px;
+}
